@@ -1,0 +1,30 @@
+body{
+   text-align: center;
+ 
+     justify-content: center; 
+     align-items: center;background-color: rgb(131, 141, 141);        
+    
+
+    }
+     body h1{
+      color: rgb(247, 40, 40);
+     }
+
+button{
+    font-size: 16px;
+     background-color: #4CAF50; 
+       color: white;
+       border-radius: 10px;
+       border: 2px solid rgb(8, 8, 8);
+       width: 100px;
+       height: 40px;
+}
+button:hover {
+  background-color: #09c212;
+}
+#bulb {
+
+ width: 350px;
+  height: auto;
+  transition: 0.3s;
+}
