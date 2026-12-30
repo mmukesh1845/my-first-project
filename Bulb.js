@@ -9,7 +9,7 @@
     btn.innerText="Turn ON";
     isOn=false;
  } else{
-    Bulb.src="lightbulb-Onn.png";
+    Bulb.src="lightbulb-ONN.png";
     btn.innerText="Turn OFF";
     isOn=true;
  }
